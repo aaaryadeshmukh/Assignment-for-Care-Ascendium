@@ -2,9 +2,9 @@
 
 A modern, multi-step registration form built with **Next.js (App Router)**, **React 19**, **TypeScript**, **Material UI**, and **Zod** validation. This project demonstrates best practices for multi-step form handling, state management, draft persistence, and server-side submission.
 
-> **GitHub Repo**: `<your-repo-url>`
+> **GitHub Repo**: [https://github.com/aaaryadeshmukh/assignment-for-CareAscendium](https://github.com/aaaryadeshmukh/assignment-for-CareAscendium)
 >
-> **Live Demo**: `<your-live-url>`
+> **Live Demo**: [Deploy to Vercel to get URL]
 
 ---
 
