@@ -4,7 +4,7 @@ A modern, multi-step registration form built with **Next.js (App Router)**, **Re
 
 > **GitHub Repo**: [https://github.com/aaaryadeshmukh/Assignment-for-Care-Ascendium](https://github.com/aaaryadeshmukh/Assignment-for-Care-Ascendium)
 >
-> **Live Demo**: [Deploy to Vercel to get URL]
+> **Live Demo**: [https://assignment-for-care-ascendium.vercel.app/](https://assignment-for-care-ascendium.vercel.app/)
 
 ---
 
